@@ -33,7 +33,7 @@
 | **Business Banking** · Credit Direct | Built the bulk payroll platform that made Credit Direct its **own first customer**. Cut payroll fees by **40%** |
 | **KEEP** · Fast FX | Cross-border payments across multiple currencies — transfers, multi-currency wallets, contact-based payments |
 | **Olori** · Nubeero | Privacy-first continuity platform — secure handover of financial & legal records to trusted contacts |
-| **Attenda** ·  | Workforce management with geofenced check-ins, face verification, and attendance reporting |
+| **Attenda**   | Workforce management with geofenced check-ins, face verification, and attendance reporting |
 | **Reputation Intelligence** · BWC Consult | AI-powered sentiment analysis and customer review management for multi-location businesses |
 
 ---
@@ -83,15 +83,6 @@
 | **60%** reduction in manual processing time | Internal ticket management system |
 | **50%** fewer post-deployment issues | Cross-team QA collaboration |
 | **20%** productivity boost | Process automation across teams |
-
----
-
-### GitHub activity 📈
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&theme=tokyonight" height="150" />
-</p>
 
 ---
 
