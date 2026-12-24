@@ -13,18 +13,18 @@
 
 ---
 
-### A little about me 🧬 → 💻
+### A little about me 💻
 
 - I came into engineering from a non-traditional path, a B.Sc. in Microbiology, which shaped how I think: systematically, with attention to how things work at a system level. Turns out the obsessive attention to detail transfers perfectly
-- 🏦 5+ years building **fintech products** like savings platforms, payroll tools, lending systems, cross-border payments, and everything in between
-- ⚡ I'm the kind of engineer who loses sleep over the gap between *"it works"* and *"it works **well**"*, monitoring, test coverage, clean architecture, UX that doesn't frustrate people
-- 🛠️ I've shipped production code with Datadog, Sentry, Mixpanel, PostHog, and Amplitude watching. I build things that are meant to be observed
-- 🔄 Currently exploring systems design at scale, application security, and everything AI Security
-- ☕ Fuelled by: curiosity, strong opinions about component architecture, and a milkshake (obviously)
+- 5+ years building **fintech products** like savings platforms, payroll tools, lending systems, cross-border payments, and everything in between
+- I'm the kind of engineer who loses sleep over the gap between *"it works"* and *"it works **well**"*, monitoring, test coverage, clean architecture, UX that doesn't frustrate people
+- I've shipped production code with Datadog, Sentry, Mixpanel, PostHog, and Amplitude watching. I build things that are meant to be observed
+- Currently exploring systems design at scale, application security, and everything AI Security
+- Fuelled by: curiosity, strong opinions about component architecture, and a milkshake (obviously)
 
 ---
 
-### What I've shipped recently 🚀
+### What I've shipped recently
 
 | Product | The story |
 |---|---|
