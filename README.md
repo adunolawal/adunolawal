@@ -4,7 +4,7 @@
 
 **Software Engineer · Lagos, Nigeria 🇳🇬**
 
-*I build financial products that actually work — for real people, in African markets, at scale.*
+*I build financial products that actually work for real people, in African markets, at scale.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adunolalawalsuliat/)
 [![Email](https://img.shields.io/badge/Email-Say%20hi-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:adunolalawal@gmail.com)
