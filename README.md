@@ -20,7 +20,7 @@
 - 🌍 I care deeply about **African financial infrastructure** NIBSS, NIP payments, open banking, the whole ecosystem
 - ⚡ I'm the kind of engineer who loses sleep over the gap between *"it works"* and *"it works **well**"*, monitoring, test coverage, clean architecture, UX that doesn't frustrate people
 - 🛠️ I've shipped production code with Datadog, Sentry, Mixpanel, PostHog, and Amplitude watching. I build things that are meant to be observed
-- 🔄 Currently exploring systems design at scale, Web3 primitives, and n8n workflow automation
+- 🔄 Currently exploring systems design at scale, application security, and everything AI Security
 - ☕ Fuelled by: curiosity, strong opinions about component architecture, and a milkshake (obviously)
 
 ---
