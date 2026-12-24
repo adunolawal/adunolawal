@@ -1,50 +1,62 @@
-Hi 
+<div align="center">
 
-My name is Adunola Lawal
+# Hey, I'm Adunola 👋🏾
 
-I love building amazing products
-✉️  You can contact me at adunolalawal@gmail.com
-🤝  I'm open to collaborating on projects
+**Software Engineer · Lagos, Nigeria 🇳🇬**
 
-Software Engineer with 5+ years building enterprise-grade financial products across African markets. Based in Lagos, Nigeria.
+*I build financial products that actually work — for real people, in African markets, at scale.*
 
-I came into engineering from a non-traditional path — a B.Sc. in Microbiology — which shaped how I think: systematically, with attention to how things work at a system level, and with a bias toward precision over cleverness. That instinct transfers well to fintech, where the cost of ambiguity is high.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adunolalawalsuliat/)
+[![Email](https://img.shields.io/badge/Email-Say%20hi-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:adunolalawal@gmail.com)
 
-My work lives where complex business logic meets real user needs: multi-step financial workflows, compliance-heavy UX, and large-scale operations tooling that holds up as products grow.
+</div>
 
 ---
 
-## What I build
+### A little about me 🧬 → 💻
 
-| Product | What it does |
+- 🎓 I have a **B.Sc. in Microbiology**. Yes, really. I debug code now instead of bacteria — turns out the obsessive attention to detail transfers perfectly
+- 🏦 5+ years building **fintech products** — savings platforms, payroll tools, lending systems, cross-border payments, and everything in between
+- 🌍 I care deeply about **African financial infrastructure** — NIBSS, NIP payments, open banking, the whole ecosystem
+- ⚡ I'm the kind of engineer who loses sleep over the gap between *"it works"* and *"it works **well**"* — monitoring, test coverage, clean architecture, UX that doesn't frustrate people
+- 🛠️ I've shipped production code with Datadog, Sentry, Mixpanel, PostHog, and Amplitude watching — I build things that are meant to be observed
+- 🔄 Currently exploring systems design at scale, Web3 primitives, and n8n workflow automation
+- ☕ Fuelled by: curiosity, strong opinions about component architecture, and coffee (obviously)
+
+---
+
+### What I've shipped recently 🚀
+
+| Product | The story |
 |---|---|
-| **Yield** (Credit Direct) | Digital savings platform — flex, fixed, and target plans. Drove a **25% increase in customer engagement** |
-| **Business Banking** (Credit Direct) | Bulk payroll platform; reduced payroll transaction fees by **40%** |
-| **NimbleX 360** (Credit Direct) | Enterprise lending system — KYC, credit assessment, telesales, loan recovery |
-| **KEEP** (Fast FX) | Cross-border payments across multiple currencies |
-| **Olori** (Nubeero) | Privacy-focused continuity platform for secure financial and legal record handover |
-| **Attenda** (BWC Consult) | Workforce management — geofenced check-ins, face verification, attendance tracking |
+| **Retail Platform** · Credit Direct | Full consumer financial app — loans, investments, bills, wallet. Mono open banking + NIBSS e-mandate + Seon fraud detection baked in |
+| **Business Banking** · Credit Direct | Built the bulk payroll platform that made Credit Direct its **own first customer**. Cut payroll fees by **40%** |
+| **KEEP** · Fast FX | Cross-border payments across multiple currencies — transfers, multi-currency wallets, contact-based payments |
+| **Olori** · Nubeero | Privacy-first continuity platform — secure handover of financial & legal records to trusted contacts |
+| **Attenda** · BWC Consult | Workforce management with geofenced check-ins, face verification, and attendance reporting |
+| **Reputation Intelligence** · BWC Consult | AI-powered sentiment analysis and customer review management for multi-location businesses |
 
 ---
 
-## Stack
+### Stack 🛠️
 
-**Frontend**
+**Frontend** — where I live
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
 
-**Backend**
+**Backend** — when I venture across the aisle
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
 
-**Data & Infrastructure**
+**Data & Infra**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
@@ -53,7 +65,7 @@ My work lives where complex business logic meets real user needs: multi-step fin
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
 
-**Testing & Observability**
+**Testing & Observability** — the part most people skip (I don't)
 
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-45ba4b?style=flat-square&logo=playwright&logoColor=white)
@@ -62,24 +74,40 @@ My work lives where complex business logic meets real user needs: multi-step fin
 
 ---
 
-## GitHub Stats
+### By the numbers 📊
+
+| What happened | Where |
+|---|---|
+| **25%** increase in customer engagement | Yield savings platform |
+| **40%** reduction in payroll transaction fees | Business banking platform |
+| **60%** reduction in manual processing time | Internal ticket management system |
+| **50%** fewer post-deployment issues | Cross-team QA collaboration |
+| **20%** productivity boost | Process automation across teams |
+
+---
+
+### GitHub activity 📈
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=default&hide_border=true&count_private=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&theme=default" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&theme=tokyonight" height="150" />
 </p>
 
 ---
 
-## Certifications
+### Certifications 🏅
 
-- AWS Certified Cloud Practitioner
-- Meta Front-End Developer Professional Certificate
-- Testing JavaScript — Kent C. Dodds
+- 🟠 AWS Certified Cloud Practitioner
+- 🔵 Meta Front-End Developer Professional Certificate
+- ✅ Testing JavaScript — Kent C. Dodds
 
 ---
 
-## Let's connect
+<div align="center">
+
+*Open to interesting conversations, good problems, and teams building things that matter.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-adunolalawalsuliat-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adunolalawalsuliat/)
 [![Email](https://img.shields.io/badge/Email-adunolalawal@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:adunolalawal@gmail.com)
+
+</div>
