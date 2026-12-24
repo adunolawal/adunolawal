@@ -15,11 +15,11 @@
 
 ### A little about me 🧬 → 💻
 
-- 🎓 I have a **B.Sc. in Microbiology**. Yes, really. I debug code now instead of bacteria — turns out the obsessive attention to detail transfers perfectly
-- 🏦 5+ years building **fintech products** — savings platforms, payroll tools, lending systems, cross-border payments, and everything in between
-- 🌍 I care deeply about **African financial infrastructure** — NIBSS, NIP payments, open banking, the whole ecosystem
-- ⚡ I'm the kind of engineer who loses sleep over the gap between *"it works"* and *"it works **well**"* — monitoring, test coverage, clean architecture, UX that doesn't frustrate people
-- 🛠️ I've shipped production code with Datadog, Sentry, Mixpanel, PostHog, and Amplitude watching — I build things that are meant to be observed
+- I came into engineering from a non-traditional path, a B.Sc. in Microbiology, which shaped how I think: systematically, with attention to how things work at a system level. Turns out the obsessive attention to detail transfers perfectly
+- 🏦 5+ years building **fintech products** like savings platforms, payroll tools, lending systems, cross-border payments, and everything in between
+- 🌍 I care deeply about **African financial infrastructure** NIBSS, NIP payments, open banking, the whole ecosystem
+- ⚡ I'm the kind of engineer who loses sleep over the gap between *"it works"* and *"it works **well**"*, monitoring, test coverage, clean architecture, UX that doesn't frustrate people
+- 🛠️ I've shipped production code with Datadog, Sentry, Mixpanel, PostHog, and Amplitude watching. I build things that are meant to be observed
 - 🔄 Currently exploring systems design at scale, Web3 primitives, and n8n workflow automation
 - ☕ Fuelled by: curiosity, strong opinions about component architecture, and coffee (obviously)
 
@@ -29,7 +29,7 @@
 
 | Product | The story |
 |---|---|
-| **Retail Platform** · Credit Direct | Full consumer financial app — loans, investments, bills, wallet. Mono open banking + NIBSS e-mandate + Seon fraud detection baked in |
+| **Retail Platform** · Credit Direct | Full consumer financial app like loans, investments, bills, wallet. Mono open banking + NIBSS e-mandate + Seon fraud detection baked in |
 | **Business Banking** · Credit Direct | Built the bulk payroll platform that made Credit Direct its **own first customer**. Cut payroll fees by **40%** |
 | **KEEP** · Fast FX | Cross-border payments across multiple currencies — transfers, multi-currency wallets, contact-based payments |
 | **Olori** · Nubeero | Privacy-first continuity platform — secure handover of financial & legal records to trusted contacts |
