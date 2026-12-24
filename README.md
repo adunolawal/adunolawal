@@ -29,11 +29,12 @@
 
 | Product | The story |
 |---|---|
+| **Yield** (Credit Direct) | Digital savings platform — flex, fixed, and target plans. Drove a **25% increase in customer engagement** |
 | **Retail Platform** · Credit Direct | Full consumer financial app like loans, investments, bills, wallet. Mono open banking + NIBSS e-mandate + Seon fraud detection baked in |
 | **Business Banking** · Credit Direct | Built the bulk payroll platform that made Credit Direct its **own first customer**. Cut payroll fees by **40%** |
 | **KEEP** · Fast FX | Cross-border payments across multiple currencies — transfers, multi-currency wallets, contact-based payments |
 | **Olori** · Nubeero | Privacy-first continuity platform — secure handover of financial & legal records to trusted contacts |
-| **Attenda** · BWC Consult | Workforce management with geofenced check-ins, face verification, and attendance reporting |
+| **Attenda** ·  | Workforce management with geofenced check-ins, face verification, and attendance reporting |
 | **Reputation Intelligence** · BWC Consult | AI-powered sentiment analysis and customer review management for multi-location businesses |
 
 ---
